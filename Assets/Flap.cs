@@ -4,6 +4,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.LowLevel;
 using UnityEngine.UIElements;
+using UnityEngine.SceneManagement;
 
 public class Flap : MonoBehaviour
 {
@@ -20,11 +21,11 @@ public class Flap : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Time.frameCount % 30 == 0)
+        if (Time.frameCount % 1 == 0)
         {
             if (Input.GetKey(KeyCode.Space))
             {
-                myRigidbody.linearVelocityY += 1.5F;
+                myRigidbody.linearVelocityY += 1F;
             }
         }
         
@@ -39,5 +40,7 @@ public class Flap : MonoBehaviour
     private void OnCollisionEnter2D(Collision2D collision)
     {
         gameObject.name = "hit";
+        SceneManager.LoadScene(sceneName: "Untitled");
+        SceneManager.UnloadSceneAsync(sceneName: "SampleScene");
     }
 }

@@ -4,7 +4,7 @@ using UnityEngine;
 public class mov : MonoBehaviour
 {
     System.Random rand = new System.Random();
-    public TMPro.TMP_Text text;
+    public ScoreKeeper scoreKeeper;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -23,7 +23,7 @@ public class mov : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Time.frameCount % 30 == 0)
+        if (Time.frameCount % 1 == 0)
         {
             if (transform.position.x < -19)
             {
@@ -32,11 +32,11 @@ public class mov : MonoBehaviour
             }
             else
             { 
-                transform.position = new Vector3(transform.position.x - 0.5F, -8); 
+                transform.position = new Vector3(transform.position.x - 0.25F, -8); 
 
                 if (transform.position.x == -0.5F)
                 {
-                    text.text = (int.Parse(text.text) + 1).ToString();
+                    scoreKeeper.AddScore();
                 }
             }
         }

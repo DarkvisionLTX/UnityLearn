@@ -22,7 +22,7 @@ public class umov : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Time.frameCount % 30 == 0)
+        if (Time.frameCount % 1 == 0)
         {
             if (transform.position.x < -19)
             {
@@ -31,7 +31,7 @@ public class umov : MonoBehaviour
             }
             else
             {
-                transform.position = new Vector3(transform.position.x - 0.5F, 8);
+                transform.position = new Vector3(transform.position.x - 0.25F, 8);
             }
         }
     }

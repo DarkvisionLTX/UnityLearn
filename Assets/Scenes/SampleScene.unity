@@ -150,7 +150,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ea5a6bad1bc88a440880c70c6dff2be4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  text: {fileID: 509523209}
+  scoreKeeper: {fileID: 975984291}
 --- !u!60 &46287808
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -308,7 +308,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ea5a6bad1bc88a440880c70c6dff2be4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  text: {fileID: 509523209}
+  scoreKeeper: {fileID: 975984291}
 --- !u!60 &88186497
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -760,6 +760,7 @@ GameObject:
   - component: {fileID: 509523208}
   - component: {fileID: 509523210}
   - component: {fileID: 509523209}
+  - component: {fileID: 509523211}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -885,6 +886,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 509523207}
   m_CullTransparentMesh: 1
+--- !u!114 &509523211
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 509523207}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b9e2818d5970940bb8036855c85919, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScoreTracker
+  score: {fileID: 509523209}
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -1263,6 +1277,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &629047208
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 629047209}
+  m_Layer: 0
+  m_Name: FPSController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &629047209
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 629047208}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.10546, y: -0.02334, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &836425493
 GameObject:
   m_ObjectHideFlags: 0
@@ -1420,7 +1465,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ea5a6bad1bc88a440880c70c6dff2be4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  text: {fileID: 509523209}
+  scoreKeeper: {fileID: 975984291}
 --- !u!1 &908814003
 GameObject:
   m_ObjectHideFlags: 0
@@ -1523,6 +1568,50 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!1 &975984290
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 975984292}
+  - component: {fileID: 975984291}
+  m_Layer: 0
+  m_Name: ScoreKeeper
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &975984291
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 975984290}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5c2ddafff149404fadc44fc1ced4c14, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScoreKeeper
+--- !u!4 &975984292
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 975984290}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.10546, y: -0.02334, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &989248350
 GameObject:
   m_ObjectHideFlags: 0
@@ -1676,6 +1765,51 @@ Transform:
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -8, y: 8, z: 0}
   m_LocalScale: {x: 1, y: -1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1720750447
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1720750449}
+  - component: {fileID: 1720750448}
+  m_Layer: 0
+  m_Name: FPSCap
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1720750448
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1720750447}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95e45737ec769d44aaf62b0b7a0476af, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FPSCap
+  targetFPS: 60
+--- !u!4 &1720750449
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1720750447}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.10546, y: -0.02334, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -1868,7 +2002,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ea5a6bad1bc88a440880c70c6dff2be4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  text: {fileID: 509523209}
+  scoreKeeper: {fileID: 975984291}
 --- !u!60 &2028309860
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -2210,7 +2344,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ea5a6bad1bc88a440880c70c6dff2be4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  text: {fileID: 509523209}
+  scoreKeeper: {fileID: 975984291}
 --- !u!60 &2115558719
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -2424,3 +2558,6 @@ SceneRoots:
   - {fileID: 1818772703}
   - {fileID: 908814007}
   - {fileID: 2115889991}
+  - {fileID: 1720750449}
+  - {fileID: 629047209}
+  - {fileID: 975984292}
